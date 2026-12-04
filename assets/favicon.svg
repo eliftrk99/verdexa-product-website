@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f2922" />
+      <stop offset="100%" stop-color="#051410" />
+    </linearGradient>
+
+    <!-- Copper/Rose Gold Premium Accent Gradient -->
+    <linearGradient id="copperGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2C9A1" />
+      <stop offset="50%" stop-color="#D99B6A" />
+      <stop offset="100%" stop-color="#A6633C" />
+    </linearGradient>
+
+    <!-- Emerald Leaf Gradient -->
+    <linearGradient id="emeraldLeaf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2A7358" />
+      <stop offset="100%" stop-color="#12382B" />
+    </linearGradient>
+
+    <filter id="subtleShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <!-- Base Favicon Background (Rounded Rectangle for modern app/browser icon look) -->
+  <rect width="512" height="512" rx="112" fill="url(#bgGlow)" />
+  
+  <!-- Subtle Outer Border/Frame -->
+  <rect x="16" y="16" width="480" height="480" rx="96" fill="none" stroke="url(#copperGold)" stroke-width="2" stroke-opacity="0.3" />
+
+  <!-- Main Symbol: Stylized Isometric Unfolding Box + Leaf 'V' -->
+  <g filter="url(#subtleShadow)" transform="translate(0, 10)">
+    
+    <!-- Left Flap / Leaf (Sustainablity / Verde) -->
+    <path d="M 256,128 
+             C 210,140 136,200 136,280 
+             C 136,325 165,360 210,380 
+             L 256,310 Z" 
+          fill="url(#emeraldLeaf)" 
+          stroke="#3A9673" 
+          stroke-width="2" />
+
+    <!-- Right Flap / Tech Box Wall (Precision / Exa) -->
+    <path d="M 256,128 
+             L 376,198 
+             C 376,280 340,350 256,410 
+             L 256,310 Z" 
+          fill="url(#bgGlow)" 
+          stroke="url(#copperGold)" 
+          stroke-width="6" 
+          stroke-linejoin="round" />
+
+    <!-- Dynamic Overlay Path: Stylized 'V' and Leaf Vein / Box Fold Line -->
+    <path d="M 136,200 
+             L 256,390 
+             L 376,200" 
+          fill="none" 
+          stroke="url(#copperGold)" 
+          stroke-width="20" 
+          stroke-linecap="round" 
+          stroke-linejoin="round" />
+
+    <!-- Isometric Box Top / Flap Contour -->
+    <path d="M 256,110 
+             L 356,168 
+             L 256,226 
+             L 156,168 Z" 
+          fill="url(#copperGold)" 
+          opacity="0.9" />
+
+    <!-- Central Glowing Core (Seed/Tech Point) -->
+    <circle cx="256" cy="280" r="14" fill="#F2C9A1" />
+  </g>
+</svg>

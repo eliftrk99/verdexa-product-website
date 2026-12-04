@@ -1,0 +1,16 @@
+{
+  "name": "VERDEXA Ambalaj",
+  "short_name": "VERDEXA",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1f3a",
+  "theme_color": "#2e7d32",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "64x64 128x128 512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
+

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="refresh" content="0; url=etiketler.html">
+  <title>Yönlendiriliyor - VERDEXA</title>
+</head>
+<body>
+  <p>Sayfaya yönlendiriliyorsunuz... Lütfen <a href="etiketler.html">buraya tıklayın</a>.</p>
+  <!-- Floating AI Assistant & WhatsApp -->
+  <div class="floating-actions-container">
+    <button type="button" class="floating-ai-btn" id="ai-chat-toggle" title="VERDEXA AI Asistan - Soru Sorun" aria-label="Yapay Zeka Asistanı">
+      <div class="ai-pulse"></div>
+      <i class="fa-solid fa-robot"></i>
+      <span class="ai-btn-label">AI Asistan</span>
+    </button>
+    <a href="https://wa.me/905550000000?text=Merhaba,%20VERDEXA%20kutu%20modelleri%20ve%20teklif%20hakkında%20bilgi%20almak%20istiyorum." target="_blank" class="floating-whatsapp" title="WhatsApp Canlı Destek" aria-label="WhatsApp İletişim">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- AI Chat Window -->
+  <div class="ai-chat-widget" id="ai-chat-widget">
+    <div class="ai-chat-header">
+      <div class="ai-header-info">
+        <div class="ai-avatar">
+          <img src="assets/favicon.svg" alt="VERDEXA AI" width="28" height="28">
+          <span class="ai-status-dot"></span>
+        </div>
+        <div>
+          <h4>VERDEXA AI Danışman</h4>
+          <span>Akıllı Ambalaj & Soru Robotu</span>
+        </div>
+      </div>
+      <button type="button" class="ai-close-btn" id="ai-chat-close" aria-label="Kapat">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <div class="ai-chat-messages" id="ai-chat-messages">
+      <div class="ai-message bot">
+        <div class="ai-msg-bubble">
+          Merhaba! Ben <strong>VERDEXA Akıllı Ambalaj Robotu</strong> 🤖<br><br>
+          Tohumlu kutu teknolojimiz, NFC & AR akıllı ambalajlarımız, Bio-Shield kaplamalarımız veya firmanıza özel teklifler hakkında bana soru sorabilirsiniz!
+        </div>
+      </div>
+      <div class="ai-quick-prompts">
+        <button type="button" class="ai-prompt-chip" onclick="askAiPrompt('Tohumlu kutu teknolojisi nasıl çalışır?')">🌱 Tohumlu Kutu Nedir?</button>
+        <button type="button" class="ai-prompt-chip" onclick="askAiPrompt('Akıllı ambalaj (NFC & AR) özellikleri nelerdir?')">📱 Akıllı NFC & AR Ambalaj</button>
+        <button type="button" class="ai-prompt-chip" onclick="askAiPrompt('Eco-Luxe ve Bio-Shield serisi farkı nedir?')">👑 Koleksiyonlar & Farklar</button>
+        <button type="button" class="ai-prompt-chip" onclick="askAiPrompt('Minimum sipariş adedi ve teslimat süresi nedir?')">📦 Minimum Sipariş & Kargo</button>
+        <button type="button" class="ai-prompt-chip" onclick="askAiPrompt('Şirket adresi ve iletişim bilgileriniz nedir?')">📍 Adres & İletişim</button>
+      </div>
+    </div>
+
+    <form class="ai-chat-input-form" id="ai-chat-form">
+      <input type="text" id="ai-user-input" placeholder="Kutular veya teknoloji hakkında soru yazın..." autocomplete="off" required>
+      <button type="submit" aria-label="Gönder"><i class="fa-solid fa-paper-plane"></i></button>
+    </form>
+  </div>
+
+</body>
+</html>

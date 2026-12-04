@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lüks Çikolata ve Lokum Kutusu (16 Bölmeli) - VERDEXA</title>
+  <meta name="description" content="16 gözlü altın seperatörlü, sert taslama kapaklı lüks çikolata, draje ve lokum hediye kutusu. Toptan fiyatlar.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="main-header">
+    <div class="container header-inner">
+      <button class="mobile-toggle" aria-label="Menüyü Aç"><i class="fa-solid fa-bars"></i></button>
+      <a href="index.html" class="logo">
+        <div class="logo-box"><img src="assets/favicon.svg" alt="VERDEXA Logo" width="44" height="44"></div>
+        <div class="logo-text">VERDEXA<span>Forming the Future of Packaging</span></div>
+      </a>
+      <div class="search-container">
+        <div class="search-input-wrapper">
+          <input type="text" class="search-input-field" placeholder="Kutu ara...">
+          <button class="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+      </div>
+      <div class="header-actions">
+        <a href="hesap.html" class="header-action-btn"><i class="fa-regular fa-user"></i> <span>Giriş</span></a>
+        <a href="sepet.html" class="header-action-btn"><i class="fa-solid fa-cart-shopping"></i> <span>Sepet</span> <span class="cart-badge" style="display:none;">0</span></a>
+        <a href="siparis-ver.html" class="btn-order-cta"><i class="fa-solid fa-paper-plane"></i> <span>Sipariş</span></a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="main-nav">
+    <div class="container">
+      <ul class="nav-links">
+        <li><a href="index.html"><i class="fa-solid fa-house"></i> Ana Sayfa</a></li>
+        <li><a href="tum-urunler.html">Tüm Ürünler</a></li>
+        <li><a href="gida-kutulari.html">Gıda Kutuları</a></li>
+        <li><a href="hediye-perakende.html" class="active">Hediye & Perakende</a></li>
+        <li><a href="ozel-baski.html">Özel Baskı & Tasarım</a></li>
+        <li><a href="etiketler.html">Etiket & Aksesuar</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="container" style="margin-top:20px;">
+    <div class="breadcrumbs">
+      <a href="index.html">Ana Sayfa</a> <span>/</span> <a href="hediye-perakende.html">Hediye & Perakende</a> <span>/</span> <span>Lüks Çikolata Kutusu</span>
+    </div>
+  </div>
+
+  <main class="container" style="margin-top:20px; margin-bottom:60px;">
+    <input type="hidden" id="detail-base-price" value="1250">
+
+    <div class="product-detail-layout">
+      <div class="detail-gallery">
+        <div class="main-image-container">
+          <img id="main-product-img" src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=800&q=80" alt="Lüks Çikolata Kutusu">
+        </div>
+      </div>
+
+      <div class="detail-info">
+        <span class="badge badge-gold" style="margin-bottom:10px;">Premium Taslama Kutu</span>
+        <h1>Lüks Çikolata & Lokum Kutusu (16 Gözlü)</h1>
+        <div class="detail-meta">
+          <span><i class="fa-solid fa-box"></i> Ürün Kodu: <strong>SK-CIK-04</strong></span>
+          <span><i class="fa-solid fa-circle-check" style="color:var(--primary);"></i> Stokta Var</span>
+        </div>
+
+        <p style="color:var(--gray-600); font-size:14px; line-height:1.6; margin-bottom:20px;">
+          Özel altın yaldız seperatörlü (bölmeli), sert mukavva taslamalı ve mat selefon kaplamalı prestijli çikolata kutusu. Özel günler, bayram hediyelikleri ve butik çikolata sunumları için idealdir.
+        </p>
+
+        <div class="detail-price-box">
+          <div class="detail-current-price" id="detail-price-display">1.250 TL</div>
+          <div class="detail-price-sub" id="detail-sub-display">(100 Adet / KDV Dahil)</div>
+        </div>
+
+        <div class="detail-pack-select">
+          <label>Paket / Adet Seçimi:</label>
+          <div class="pack-options">
+            <div class="pack-btn active" data-multiplier="1">100 Adet</div>
+            <div class="pack-btn" data-multiplier="5">500 Adet (%6 İndirim)</div>
+            <div class="pack-btn" data-multiplier="10">1.000 Adet (%10 İndirim)</div>
+          </div>
+        </div>
+
+        <div class="detail-actions">
+          <div class="qty-stepper">
+            <button type="button" class="qty-btn" onclick="updateDetailQty(-1)">-</button>
+            <input type="text" id="detail-qty-input" class="qty-input" value="1" readonly>
+            <button type="button" class="qty-btn" onclick="updateDetailQty(1)">+</button>
+          </div>
+          <button type="button" class="btn btn-primary btn-lg" onclick="handleDetailAddToCart('cikolata-lokum-kutusu')" style="flex:1;">
+            <i class="fa-solid fa-cart-shopping"></i> Sepete Ekle
+          </button>
+          <a href="ozel-baski.html" class="btn btn-secondary btn-lg">Özel Baskı</a>
+        </div>
+
+        <ul class="detail-features-list">
+          <li><i class="fa-solid fa-gem"></i> <strong>16'lı Altın Seperatör:</strong> Çikolataları ayrı tutar, şık sunum sağlar.</li>
+          <li><i class="fa-solid fa-shield-halved"></i> <strong>Sert Mukavva:</strong> Ezilmelere karşı dayanıklı 2 mm gövde.</li>
+          <li><i class="fa-solid fa-sparkles"></i> <strong>Yaldız Baskı Uyumu:</strong> Logo için varak baskıya uygundur.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="detail-tabs-container">
+      <div class="tabs-nav">
+        <button type="button" class="tab-nav-btn active" data-tab="tab-desc">Ürün Açıklaması</button>
+        <button type="button" class="tab-nav-btn" data-tab="tab-specs">Teknik Özellikler</button>
+      </div>
+      <div class="tab-pane active" id="tab-desc">
+        <p>İçerisinde 16 adet standart madlen veya spesiyal çikolata bölmesi bulunur. Seperatör istendiğinde çıkartılabilir, lokum veya draje kutusu olarak da kullanılabilir.</p>
+      </div>
+      <div class="tab-pane" id="tab-specs">
+        <table class="specs-table">
+          <tbody>
+            <tr><th>Ölçüler</th><td>22 x 16 x 4 cm</td></tr>
+            <tr><th>Seperatör</th><td>16 Gözlü Altın Yaldız Karton Bölme</td></tr>
+            <tr><th>Malzeme</th><td>Sert Mukavva + 150 gr Kuşe Sıvama + Mat Selefon</td></tr>
+            <tr><th>Paket Adedi</th><td>100 Adet</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+      <!-- Floating AI Assistant & WhatsApp -->
+  <div class="floating-actions-container">
+    <button type="button" class="floating-ai-btn" id="ai-chat-toggle" title="VERDEXA AI Asistan - Soru Sorun" aria-label="Yapay Zeka Asistanı">
+      <div class="ai-pulse"></div>
+      <i class="fa-solid fa-robot"></i>
+      <span class="ai-btn-label">AI Asistan</span>
+    </button>
+    <a href="https://wa.me/905550000000?text=Merhaba,%20VERDEXA%20kutu%20modelleri%20ve%20teklif%20hakkında%20bilgi%20almak%20istiyorum." target="_blank" class="floating-whatsapp" title="WhatsApp Canlı Destek" aria-label="WhatsApp İletişim">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- AI Chat Window -->
+  <div class="ai-chat-widget" id="ai-chat-widget">
+    <div class="ai-chat-header">
+      <div class="ai-header-info">
+        <div class="ai-avatar">
+          <img src="assets/favicon.svg" alt="VERDEXA AI" width="28" height="28">
+          <span class="ai-status-dot"></span>
+        </div>
+        <div>
+          <h4>VERDEXA AI Danışman</h4>
+          <span>Akıllı Ambalaj & Soru Robotu</span>
+        </div>
+      </div>
+      <button type="button" class="ai-close-btn" id="ai-chat-close" aria-label="Kapat">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <div class="ai-chat-messages" id="ai-chat-messages">
+      <div class="ai-message bot">
+        <div class="ai-msg-bubble">
+          Merhaba! Ben <strong>VERDEXA Akıllı Ambalaj Robotu</strong> 🤖<br><br>
+          Tohumlu kutu teknolojimiz, NFC & AR akıllı ambalajlarımız, Bio-Shield kaplamalarımız veya firmanıza özel teklifler hakkında bana soru sorabilirsiniz!
+        </div>
+      </div>
+      <div class="ai-quick-prompts">
+        <button type="button" class="ai-prompt-chip" onclick="askAiPrompt('Tohumlu kutu teknolojisi nasıl çalışır?')">🌱 Tohumlu Kutu Nedir?</button>
+        <button type="button" class="ai-prompt-chip" onclick="askAiPrompt('Akıllı ambalaj (NFC & AR) özellikleri nelerdir?')">📱 Akıllı NFC & AR Ambalaj</button>
+        <button type="button" class="ai-prompt-chip" onclick="askAiPrompt('Eco-Luxe ve Bio-Shield serisi farkı nedir?')">👑 Koleksiyonlar & Farklar</button>
+        <button type="button" class="ai-prompt-chip" onclick="askAiPrompt('Minimum sipariş adedi ve teslimat süresi nedir?')">📦 Minimum Sipariş & Kargo</button>
+        <button type="button" class="ai-prompt-chip" onclick="askAiPrompt('Şirket adresi ve iletişim bilgileriniz nedir?')">📍 Adres & İletişim</button>
+      </div>
+    </div>
+
+    <form class="ai-chat-input-form" id="ai-chat-form">
+      <input type="text" id="ai-user-input" placeholder="Kutular veya teknoloji hakkında soru yazın..." autocomplete="off" required>
+      <button type="submit" aria-label="Gönder"><i class="fa-solid fa-paper-plane"></i></button>
+    </form>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-col footer-about">
+          <div class="logo" style="margin-bottom:16px;">
+            <div class="logo-box"><img src="assets/favicon.svg" alt="VERDEXA Logo" width="44" height="44"></div>
+            <div class="logo-text" style="color:var(--white);">VERDEXA<span style="color:#4ade80;">Forming the Future of Packaging</span></div>
+          </div>
+          <p>VERDEXA, gıda ve perakende sektörüne yenilikçi, kaliteli ve çevre dostu kutu ambalaj çözümleri üreten öncü ambalaj üreticisidir.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Kurumsal & Destek</h4>
+          <ul class="footer-links">
+            <li><a href="hakkimizda.html"><i class="fa-solid fa-chevron-right"></i> Hakkımızda</a></li>
+            <li><a href="ozel-baski.html"><i class="fa-solid fa-chevron-right"></i> Özel Baskı Rehberi</a></li>
+            <li><a href="kampanyalar.html"><i class="fa-solid fa-chevron-right"></i> Kampanyalar</a></li>
+            <li><a href="kvkk.html"><i class="fa-solid fa-chevron-right"></i> KVKK Politikası</a></li>
+            <li><a href="iletisim.html"><i class="fa-solid fa-chevron-right"></i> İletişim & Harita</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>İletişim & Konum</h4>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Dudullu OSB Mah. Ambalajcılar Cad. No:12 Ümraniye / İstanbul</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <span>0 (216) 555 00 00 / 0555 000 00 00</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span>info@verdexa.com</span>
+          </div>
+        </div>
+
+        <div class="footer-col footer-map-col">
+          <h4>Konumumuz</h4>
+          <div style="border-radius:var(--radius-md); overflow:hidden; height:140px; border:1px solid rgba(255,255,255,0.15); box-shadow:0 2px 8px rgba(0,0,0,0.25);">
+            <iframe 
+              title="VERDEXA Harita Konumu"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12041.56784307304!2d29.1685!3d40.9995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cac6551b9e59d5%3A0x6a0c5c36729a433a!2sDudullu%20Organize%20Sanayi%20B%C3%B6lgesi%2C%20%C3%9Cmraniye%2F%C4%B0stanbul!5e0!3m2!1str!2str!4v1700000000000!5m2!1str!2str" 
+              width="100%" 
+              height="100%" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <div>
+          &copy; 2026 VERDEXA Ambalaj Sanayi ve Ticaret A.Ş. Tüm Hakları Saklıdır.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/products-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

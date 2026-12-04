@@ -1,0 +1,22 @@
+{
+  "name": "verdexa-packaging-website",
+  "version": "1.0.0",
+  "description": "VERDEXA - Özel Tasarım Gıda ve Perakende Kutuları Web Sitesi",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve . -l 3000",
+    "start": "npx serve . -l 3000",
+    "build": "echo 'Static build ready.'"
+  },
+  "keywords": [
+    "kutu",
+    "ambalaj",
+    "gida-kutulari",
+    "baklava-kutusu",
+    "pizza-kutusu",
+    "e-ticaret"
+  ],
+  "author": "VERDEXA",
+  "license": "MIT"
+}
+
